@@ -11,3 +11,6 @@ go.work.sum
 .idea/
 .vscode/
 .DS_Store
+
+#ignore the binary
+monkey
